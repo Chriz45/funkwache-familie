@@ -3,39 +3,88 @@
   "ausgabe": "2026-W50",
   "datum": "2026-12-13",
   "titel": "KI-Stimmen am Telefon und der Weg zu 6G",
-  "zusammenfassung": "Betrüger können mit KI Stimmen nachmachen. Ein Familien-Codewort schützt uns. 6G kommt frühestens 2030.",
+  "zusammenfassung": "KI kann Stimmen täuschend echt nachmachen – das hilft Menschen, die ihre Stimme verloren haben, und nützt zugleich Betrügern. 6G kommt frühestens 2030 und soll wie ein Radar die Umgebung erkennen. Beides hat echte Vorteile und echte Risiken.",
   "ampel": "gelb",
-  "ampelText": "Aufpassen, aber keine Angst: Mit einem Codewort und einem Rückruf sind wir gut geschützt.",
+  "ampelText": "Gelb heißt: Die Risiken sind real und schon im Alltag angekommen. Mit Codewort und Rückruf lässt sich das größte davon gut abfangen.",
   "themen": [
     {
       "symbol": "phone.badge.waveform",
       "titel": "Falsche Stimmen am Telefon",
       "text": "Eine KI kann aus kurzen Sprachaufnahmen, zum Beispiel aus Videos im Internet, eine Stimme nachbauen. Betrüger rufen dann an und klingen wie ein Familienmitglied in Not.",
-      "fuerUns": "Wir vereinbaren ein Familien-Codewort. Wer am Telefon Geld will, muss das Codewort kennen. Im Zweifel: auflegen und die Person unter ihrer bekannten Nummer zurückrufen."
+      "fuerUns": "Wir vereinbaren ein Familien-Codewort. Wer am Telefon Geld will, muss das Codewort kennen. Im Zweifel: auflegen und die Person unter ihrer bekannten Nummer zurückrufen.",
+      "vorteile": [
+        "Menschen, die durch Krankheit ihre Stimme verlieren, können mit einer KI-Kopie weiter mit ihrer eigenen Stimme sprechen.",
+        "Hörbücher, Vorlesefunktionen und Übersetzungen werden günstiger und für viel mehr Sprachen möglich.",
+        "Funkwache nutzt diese Technik selbst: Jordeas Stimme ist eine KI-Stimme."
+      ],
+      "nachteile": [
+        "Wenige Sekunden aus einem Video im Internet reichen, um eine Stimme nachzumachen.",
+        "Am Telefon kann man eine gute KI-Stimme kaum noch vom Original unterscheiden. Auf das eigene Ohr ist kein Verlass mehr.",
+        "Betroffen sind vor allem ältere Menschen. Die Schäden gehen oft in die Zehntausende Euro.",
+        "Ein Codewort schützt nur, wenn es vorher vereinbart wurde und alle es kennen."
+      ]
     },
     {
       "symbol": "checkmark.seal",
       "titel": "Neue Regeln für KI in Europa",
       "text": "Das EU-Gesetz über Künstliche Intelligenz verlangt, dass KI-gemachte Bilder, Videos und Stimmen gekennzeichnet werden. Seit dem 9. Dezember 2026 haften Hersteller außerdem auch für Schäden durch fehlerhafte Software und KI.",
-      "fuerUns": "Ein Hinweis wie „mit KI erstellt“ hilft. Betrüger halten sich aber nicht an Regeln, deshalb bleibt das Codewort wichtig."
+      "fuerUns": "Ein Hinweis wie „mit KI erstellt“ hilft. Betrüger halten sich aber nicht an Regeln, deshalb bleibt das Codewort wichtig.",
+      "vorteile": [
+        "KI-gemachte Bilder, Videos und Stimmen müssen gekennzeichnet werden. Das schafft mehr Durchblick.",
+        "Seit dem 9. Dezember 2026 haften Hersteller auch für Schäden durch fehlerhafte Software und KI. Wer geschädigt wird, hat es leichter, Ersatz zu bekommen."
+      ],
+      "nachteile": [
+        "Die strengeren Regeln für besonders riskante KI wurden auf Dezember 2027 verschoben, also 16 Monate später als geplant.",
+        "Betrüger halten sich nicht an Kennzeichnungspflichten. Ein fehlender Hinweis heißt nicht, dass etwas echt ist.",
+        "Die neue Haftung gilt nur für Produkte, die ab dem 9. Dezember 2026 neu auf den Markt kommen."
+      ]
     },
     {
       "symbol": "cart",
       "titel": "KI, die für uns einkauft",
       "text": "Erste KI-Assistenten sollen selbst Reisen buchen und einkaufen können. Man hinterlegt dafür seine Zahlungsdaten beim Assistenten.",
-      "fuerUns": "Erst ausprobieren, wenn wir die App gut kennen. Nie Zahlungsdaten bei unbekannten KI-Diensten eingeben."
+      "fuerUns": "Erst ausprobieren, wenn wir die App gut kennen. Nie Zahlungsdaten bei unbekannten KI-Diensten eingeben.",
+      "vorteile": [
+        "Spart Zeit bei lästigen Aufgaben wie Preise vergleichen oder Reisen zusammenstellen.",
+        "Kann Angebote finden, die man selbst übersehen hätte."
+      ],
+      "nachteile": [
+        "Man muss dem Assistenten seine Zahlungsdaten anvertrauen.",
+        "Macht die KI einen Fehler, ist oft unklar, wer dafür geradesteht.",
+        "Es ist nicht immer erkennbar, ob die KI das beste Angebot wählt oder eines, für das ein Händler bezahlt hat.",
+        "Viele Verbraucher in Deutschland sind laut Umfragen noch sehr skeptisch."
+      ]
     },
     {
       "symbol": "antenna.radiowaves.left.and.right",
       "titel": "6G: der nächste Mobilfunk",
       "text": "Die Regeln für 6G werden von 2027 bis Ende 2028 geschrieben. Die ersten 6G-Netze werden ab etwa 2030 erwartet. 6G soll Daten übertragen und gleichzeitig wie ein Radar die Umgebung erkennen können.",
-      "fuerUns": "Heute müssen wir nichts tun. Die Datenschutzbehörden fordern schon jetzt, dass der Schutz der Privatsphäre von Anfang an eingebaut wird."
+      "fuerUns": "Heute müssen wir nichts tun. Die Datenschutzbehörden fordern schon jetzt, dass der Schutz der Privatsphäre von Anfang an eingebaut wird.",
+      "vorteile": [
+        "Deutlich schnelleres und zuverlässigeres Internet, auch für viele Geräte gleichzeitig.",
+        "Die Radar-Funktion kann selbstfahrenden Autos, Rettungskräften und bei Großveranstaltungen helfen, zum Beispiel um Gedränge früh zu erkennen."
+      ],
+      "nachteile": [
+        "Das Netz kann Menschen erfassen, auch wenn sie gar kein Handy dabeihaben, laut Fachleuten sogar durch Wände und bis hin zu Atmung und Herzschlag.",
+        "Die Datenschutzbehörden sagen: Eine Einwilligung aller Betroffenen ist bei so einer flächendeckenden Technik praktisch nicht möglich.",
+        "Schutzmethoden wie Anonymisierung sind bisher in keinem WLAN- oder 6G-Standard festgeschrieben.",
+        "Ob und wie streng der Gesetzgeber das regelt, ist noch offen."
+      ]
     },
     {
       "symbol": "wifi",
       "titel": "Router, die Bewegung spüren",
       "text": "In den USA hat ein großer Anbieter seine Router per Update so erweitert, dass sie Bewegungen in der Wohnung über WLAN-Funk erkennen. Das ist eine Vorstufe dessen, was später auch 6G können soll.",
-      "fuerUns": "Funkwache auf Chrizantus' Mac passt genau darauf auf und meldet, wenn sich ein Router in unserer Nähe so verändert."
+      "fuerUns": "Funkwache auf Chrizantus' Mac passt genau darauf auf und meldet, wenn sich ein Router in unserer Nähe so verändert.",
+      "vorteile": [
+        "Funktioniert als Alarmanlage ohne Kamera, man wird also nicht gefilmt.",
+        "Kann helfen, bei alleinlebenden älteren Menschen zu merken, ob es ihnen gut geht."
+      ],
+      "nachteile": [
+        "Mitbewohner, Gäste oder Nachbarn merken oft nicht, dass ihre Bewegungen erfasst werden.",
+        "Die Funktion kam in den USA per Update auf Router, die schon in den Wohnungen standen.",
+        "Die Bewegungsdaten werden beim Anbieter verarbeitet. Was genau damit passiert, hängt von dessen Regeln ab."
+      ]
     }
   ],
   "tipp": {
@@ -43,15 +92,39 @@
     "text": "Sucht euch heute beim Abendessen ein Familien-Codewort aus. Es sollte leicht zu merken sein, aber nirgends im Internet stehen."
   },
   "quellen": [
-    {"titel": "borncity: KI-Stimmen treiben Telefonbetrug", "url": "https://borncity.com/news/ki-stimmen-treiben-telefonbetrug-auf-neuen-hoechststand/"},
-    {"titel": "Ostdeutsche Allgemeine: Polizei warnt vor KI-Betrugsanrufen", "url": "https://ostdeutscheallgemeine.com/article/betrugsanrufe-mit-ki-polizei-warnt-vor-falschen-stimmen-10573314"},
-    {"titel": "lexika.de: Neuerungen Dezember 2026", "url": "https://www.lexika.de/?p=238966"},
-    {"titel": "ORF: Strengere KI-Regeln sollen später kommen", "url": "https://orf.at/stories/3423764/"},
-    {"titel": "Tagesspiegel: KI-Einkaufsagenten starten im Handel", "url": "https://www.tagesspiegel.de/wirtschaft/die-agentische-ki-kommt-urlaubsbuchung-per-ki-einkaufsagenten-starten-im-handel-15081966.html"},
-    {"titel": "Ericsson: 6G-Zeitplan", "url": "https://www.ericsson.com/en/blog/2026/6/6g-standardization-key-milestones-and-ran-decisions"},
-    {"titel": "Datenschutzkonferenz: Positionspapier ISAC", "url": "https://www.datenschutzkonferenz-online.de/media/dskb/20260617_Beschluss_DSK_Positionspapier-ISAC-Standardisierung-in-WiFi-und-6G.pdf"},
-    {"titel": "PC-Welt: Router werden per Update zum Bewegungsmelder", "url": "https://www.pcwelt.de/?p=3215540"}
+    {
+      "titel": "borncity: KI-Stimmen treiben Telefonbetrug",
+      "url": "https://borncity.com/news/ki-stimmen-treiben-telefonbetrug-auf-neuen-hoechststand/"
+    },
+    {
+      "titel": "Ostdeutsche Allgemeine: Polizei warnt vor KI-Betrugsanrufen",
+      "url": "https://ostdeutscheallgemeine.com/article/betrugsanrufe-mit-ki-polizei-warnt-vor-falschen-stimmen-10573314"
+    },
+    {
+      "titel": "lexika.de: Neuerungen Dezember 2026",
+      "url": "https://www.lexika.de/?p=238966"
+    },
+    {
+      "titel": "ORF: Strengere KI-Regeln sollen später kommen",
+      "url": "https://orf.at/stories/3423764/"
+    },
+    {
+      "titel": "Tagesspiegel: KI-Einkaufsagenten starten im Handel",
+      "url": "https://www.tagesspiegel.de/wirtschaft/die-agentische-ki-kommt-urlaubsbuchung-per-ki-einkaufsagenten-starten-im-handel-15081966.html"
+    },
+    {
+      "titel": "Ericsson: 6G-Zeitplan",
+      "url": "https://www.ericsson.com/en/blog/2026/6/6g-standardization-key-milestones-and-ran-decisions"
+    },
+    {
+      "titel": "Datenschutzkonferenz: Positionspapier ISAC",
+      "url": "https://www.datenschutzkonferenz-online.de/media/dskb/20260617_Beschluss_DSK_Positionspapier-ISAC-Standardisierung-in-WiFi-und-6G.pdf"
+    },
+    {
+      "titel": "PC-Welt: Router werden per Update zum Bewegungsmelder",
+      "url": "https://www.pcwelt.de/?p=3215540"
+    }
   ],
-  "sprechtext": "Hallo, hier ist Jordea mit dem Funkwache-Wochenbericht für unsere Familie. Diese Woche gibt es ein wichtiges Thema: falsche Stimmen am Telefon. Eine künstliche Intelligenz kann heute aus kurzen Sprachaufnahmen eine Stimme nachmachen. Betrüger rufen dann an und klingen zum Beispiel wie euer Kind oder Enkel in Not. Deshalb mein Tipp: Vereinbart ein Familien-Codewort. Wer am Telefon Geld will, muss dieses Wort kennen. Und wenn ihr unsicher seid: auflegen und die Person unter ihrer bekannten Nummer zurückrufen. Die Polizei ruft übrigens nie an, um Geld zu verlangen. Zweites Thema: In Europa müssen KI-gemachte Bilder, Videos und Stimmen gekennzeichnet werden. Das hilft, aber Betrüger halten sich nicht daran. Und zum Schluss 6G, der nächste Mobilfunk. Die Regeln dafür werden bis Ende 2028 geschrieben, die ersten Netze kommen wohl ab 2030. 6G soll die Umgebung ähnlich wie ein Radar erkennen können. Heute müssen wir nichts tun, und Funkwache passt zu Hause schon auf. Die Ampel steht diese Woche auf Gelb: aufpassen, aber keine Angst. Bis nächsten Sonntag!",
+  "sprechtext": "Hallo, hier ist Jordea mit dem Funkwache-Wochenbericht für unsere Familie. Erstes Thema: KI-Stimmen. Eine künstliche Intelligenz kann heute aus wenigen Sekunden Sprache eine Stimme nachmachen. Der Vorteil: Menschen, die durch Krankheit ihre Stimme verlieren, können weiter mit ihrer eigenen Stimme sprechen. Auch meine Stimme ist so entstanden. Der Nachteil: Betrüger rufen an und klingen wie euer Kind oder Enkel in Not. Am Telefon ist das kaum noch zu erkennen. Deshalb: Vereinbart ein Familien-Codewort, und legt im Zweifel auf und ruft unter der bekannten Nummer zurück. Zweites Thema: neue KI-Regeln in Europa. Gut ist, dass KI-Inhalte gekennzeichnet werden müssen und Hersteller jetzt auch für fehlerhafte KI haften. Weniger gut: Die strengeren Regeln für riskante KI wurden auf Ende 2027 verschoben, und Betrüger halten sich ohnehin nicht daran. Drittes Thema: 6G, der nächste Mobilfunk, ab etwa 2030. Es wird schneller und kann wie ein Radar die Umgebung erkennen. Das hilft zum Beispiel Rettungskräften. Es kann aber auch Menschen ohne Handy erfassen, und echte Schutzregeln gibt es dafür noch nicht. Die Ampel steht auf Gelb: Die Risiken sind echt, aber mit Codewort und Rückruf sind wir beim wichtigsten Punkt gut geschützt. Bis nächsten Sonntag!",
   "audio": "audio/2026-W50.mp3"
 }
