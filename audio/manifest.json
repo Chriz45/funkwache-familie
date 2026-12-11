@@ -1,1 +1,12 @@
-{}
+{
+  "audio/2026-W50.mp3": "8fdef7ca524d8d19a83d26a98d2fc9c44094fd59fdb21c60295a61c2bd53000b",
+  "audio/lexikon-ki.mp3": "4f0d2272c2ef969eb8c5e074b662ca740a646b4a669f01c935f1313f1d5493b0",
+  "audio/lexikon-chatbot.mp3": "2829e2007c5c2ad2b6426fe6c9f1defd905bea09606ead027e0878e06b3ace54",
+  "audio/lexikon-deepfake.mp3": "2b25ae260b206bd350aa3e2b64e20440df09568668405b77ae2584eba13f9be8",
+  "audio/lexikon-ki-agent.mp3": "f5d7c613b3ee4782ebcd277511e97594f970e533609c4ba851445740ca52ddaa",
+  "audio/lexikon-6g.mp3": "1e3db9c84bca1d5abf4e81daeb74cf9c895893d503872fe3465c50b8379f86f0",
+  "audio/lexikon-isac.mp3": "ae0cd0f5de2e7f162e05cc124807489b4e4ec4e1d5f65938d8ae5bb4d8c117f4",
+  "audio/lexikon-wlan-sensing.mp3": "0166800fda7736ab22aca8e02d17d367c8f9ff0204da9a1a77db10f058e926a6",
+  "audio/lexikon-funkwache.mp3": "c8022bc7c9b34200581741ba2bf317424f029c3c9f186de4f27b69f402c6b4c0",
+  "audio/lexikon-tipps.mp3": "73e2f099092e582dbafd1f2cf61783d2a2965350b358991ff6271d5ea6e76acc"
+}
