@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "eintraege": [
+    {
+      "id": "ki",
+      "symbol": "brain",
+      "titel": "Was ist KI?",
+      "kurz": "Ein Computerprogramm, das aus sehr vielen Beispielen gelernt hat.",
+      "text": "KI heißt Künstliche Intelligenz, auf Englisch AI. Eine KI hat aus riesigen Mengen an Texten, Bildern oder Tönen Muster gelernt. Damit kann sie Fragen beantworten, Bilder malen oder Stimmen erzeugen. Sie denkt nicht wie ein Mensch, sondern rechnet aus, was am wahrscheinlichsten passt. Deshalb kann sie sich auch irren.",
+      "merksatz": "KI ist ein kluges Werkzeug, aber kein Mensch, und sie kann sich irren."
+    },
+    {
+      "id": "chatbot",
+      "symbol": "bubble.left.and.bubble.right",
+      "titel": "Was ist ein Chatbot?",
+      "kurz": "Eine KI, mit der man schreiben oder sprechen kann.",
+      "text": "Ein Chatbot wie ChatGPT, Gemini oder Claude antwortet in ganzen Sätzen. Er kann erklären, übersetzen und Texte schreiben. Wichtige Dinge wie Gesundheit, Geld oder Recht sollte man trotzdem bei Fachleuten nachprüfen. Geheime Daten wie Passwörter oder Kontonummern gehören nie in einen Chatbot.",
+      "merksatz": "Fragen ja, Geheimnisse nein."
+    },
+    {
+      "id": "deepfake",
+      "symbol": "theatermasks",
+      "titel": "Was ist ein Deepfake?",
+      "kurz": "Ein mit KI gefälschtes Bild, Video oder eine gefälschte Stimme.",
+      "text": "Mit KI kann man Gesichter in Videos austauschen oder Stimmen nachmachen. Das sieht und klingt oft echt. Betrüger nutzen das für Schockanrufe: Am Telefon klingt jemand wie ein Familienmitglied in Not und will Geld. Unser Schutz ist ein Familien-Codewort und ein Rückruf unter der bekannten Nummer.",
+      "merksatz": "Kein Codewort, kein Geld. Erst auflegen, dann zurückrufen."
+    },
+    {
+      "id": "ki-agent",
+      "symbol": "person.badge.clock",
+      "titel": "Was ist ein KI-Agent?",
+      "kurz": "Eine KI, die nicht nur antwortet, sondern selbst Aufgaben erledigt.",
+      "text": "Ein KI-Agent kann zum Beispiel einen Termin buchen, eine Reise suchen oder einkaufen. Dafür bekommt er Zugriff auf Konten oder Zahlungsdaten. Das spart Zeit, braucht aber Vertrauen. Man sollte immer selbst bestätigen, bevor Geld ausgegeben wird.",
+      "merksatz": "Der Agent macht Vorschläge, ich sage Ja oder Nein."
+    },
+    {
+      "id": "6g",
+      "symbol": "antenna.radiowaves.left.and.right",
+      "titel": "Was ist 6G?",
+      "kurz": "Die nächste Generation des Mobilfunks nach 5G, ab etwa 2030.",
+      "text": "Mit jeder Generation wird Mobilfunk schneller. 6G soll aber noch etwas Neues können: Die Funkmasten sollen ihre Umgebung erkennen, ähnlich wie ein Radar. Das hilft zum Beispiel selbstfahrenden Autos. Es kann aber auch Menschen erfassen, die gar kein Handy dabeihaben. Deshalb fordern Datenschützer klare Regeln.",
+      "merksatz": "6G funkt und erkennt gleichzeitig. Gute Regeln sind wichtig."
+    },
+    {
+      "id": "isac",
+      "symbol": "dot.radiowaves.left.and.right",
+      "titel": "Was ist ISAC?",
+      "kurz": "Funk, der gleichzeitig Daten sendet und die Umgebung abtastet.",
+      "text": "ISAC heißt Integrated Sensing and Communication. Funkwellen prallen an Wänden, Möbeln und Menschen ab. Aus diesen Echos kann ein Computer erkennen, ob sich jemand bewegt oder sogar atmet. Das geht über WLAN schon heute und soll mit 6G großflächig möglich werden.",
+      "merksatz": "Funkwellen sind wie Echos: Man kann aus ihnen etwas über den Raum lernen."
+    },
+    {
+      "id": "wlan-sensing",
+      "symbol": "wifi",
+      "titel": "Was ist WLAN-Sensing?",
+      "kurz": "Ein WLAN-Router, der Bewegungen in der Wohnung spürt.",
+      "text": "Manche Router können per Update lernen, Bewegungen zu erkennen, ganz ohne Kamera. Das kann nützlich sein, zum Beispiel als Alarmanlage oder um zu sehen, ob es Oma gut geht. Wichtig ist, dass alle Bewohner davon wissen und zustimmen. Seit 2025 gibt es dafür einen weltweiten Standard mit dem Namen IEEE 802.11bf.",
+      "merksatz": "Bewegungs-WLAN nur, wenn alle Bescheid wissen."
+    },
+    {
+      "id": "funkwache",
+      "symbol": "shield.lefthalf.filled",
+      "titel": "Was macht Funkwache?",
+      "kurz": "Unser Wächter, der auf Funk-Radar in der Nähe achtet.",
+      "text": "Funkwache läuft auf Chrizantus' Mac und schaut sich regelmäßig alle WLAN-Router in der Umgebung an. Wenn ein Router anzeigt, dass er Bewegungen erkennen kann, oder sich plötzlich verändert, gibt es eine Meldung. Funkwache hört nur zu und sendet selbst nichts. Ein Hinweis heißt: genauer hinschauen, nicht in Panik geraten.",
+      "merksatz": "Funkwache hört zu, sendet nichts und meldet Auffälliges."
+    },
+    {
+      "id": "tipps",
+      "symbol": "checklist",
+      "titel": "Unsere 5 Familien-Regeln",
+      "kurz": "Einfache Regeln, die uns vor KI-Tricks schützen.",
+      "text": "Erstens: Wir haben ein Familien-Codewort. Zweitens: Bei Geldforderungen am Telefon legen wir auf und rufen selbst zurück. Drittens: Passwörter und Kontodaten geben wir nie in eine KI ein. Viertens: Wir teilen nicht zu viele Sprachaufnahmen und Videos öffentlich. Fünftens: Wenn etwas komisch ist, fragen wir in der Familie nach.",
+      "merksatz": "Codewort, Rückruf, keine Geheimnisse, wenig teilen, nachfragen."
+    }
+  ]
+}

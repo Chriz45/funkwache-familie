@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "ausgabe": "2026-W50",
+  "datum": "2026-12-13",
+  "titel": "KI-Stimmen am Telefon und der Weg zu 6G",
+  "zusammenfassung": "Betrüger können mit KI Stimmen nachmachen. Ein Familien-Codewort schützt uns. 6G kommt frühestens 2030.",
+  "ampel": "gelb",
+  "ampelText": "Aufpassen, aber keine Angst: Mit einem Codewort und einem Rückruf sind wir gut geschützt.",
+  "themen": [
+    {
+      "symbol": "phone.badge.waveform",
+      "titel": "Falsche Stimmen am Telefon",
+      "text": "Eine KI kann aus kurzen Sprachaufnahmen, zum Beispiel aus Videos im Internet, eine Stimme nachbauen. Betrüger rufen dann an und klingen wie ein Familienmitglied in Not.",
+      "fuerUns": "Wir vereinbaren ein Familien-Codewort. Wer am Telefon Geld will, muss das Codewort kennen. Im Zweifel: auflegen und die Person unter ihrer bekannten Nummer zurückrufen."
+    },
+    {
+      "symbol": "checkmark.seal",
+      "titel": "Neue Regeln für KI in Europa",
+      "text": "Das EU-Gesetz über Künstliche Intelligenz verlangt, dass KI-gemachte Bilder, Videos und Stimmen gekennzeichnet werden. Seit dem 9. Dezember 2026 haften Hersteller außerdem auch für Schäden durch fehlerhafte Software und KI.",
+      "fuerUns": "Ein Hinweis wie „mit KI erstellt“ hilft. Betrüger halten sich aber nicht an Regeln, deshalb bleibt das Codewort wichtig."
+    },
+    {
+      "symbol": "cart",
+      "titel": "KI, die für uns einkauft",
+      "text": "Erste KI-Assistenten sollen selbst Reisen buchen und einkaufen können. Man hinterlegt dafür seine Zahlungsdaten beim Assistenten.",
+      "fuerUns": "Erst ausprobieren, wenn wir die App gut kennen. Nie Zahlungsdaten bei unbekannten KI-Diensten eingeben."
+    },
+    {
+      "symbol": "antenna.radiowaves.left.and.right",
+      "titel": "6G: der nächste Mobilfunk",
+      "text": "Die Regeln für 6G werden von 2027 bis Ende 2028 geschrieben. Die ersten 6G-Netze werden ab etwa 2030 erwartet. 6G soll Daten übertragen und gleichzeitig wie ein Radar die Umgebung erkennen können.",
+      "fuerUns": "Heute müssen wir nichts tun. Die Datenschutzbehörden fordern schon jetzt, dass der Schutz der Privatsphäre von Anfang an eingebaut wird."
+    },
+    {
+      "symbol": "wifi",
+      "titel": "Router, die Bewegung spüren",
+      "text": "In den USA hat ein großer Anbieter seine Router per Update so erweitert, dass sie Bewegungen in der Wohnung über WLAN-Funk erkennen. Das ist eine Vorstufe dessen, was später auch 6G können soll.",
+      "fuerUns": "Funkwache auf Chrizantus' Mac passt genau darauf auf und meldet, wenn sich ein Router in unserer Nähe so verändert."
+    }
+  ],
+  "tipp": {
+    "titel": "Tipp der Woche",
+    "text": "Sucht euch heute beim Abendessen ein Familien-Codewort aus. Es sollte leicht zu merken sein, aber nirgends im Internet stehen."
+  },
+  "quellen": [
+    {"titel": "borncity: KI-Stimmen treiben Telefonbetrug", "url": "https://borncity.com/news/ki-stimmen-treiben-telefonbetrug-auf-neuen-hoechststand/"},
+    {"titel": "Ostdeutsche Allgemeine: Polizei warnt vor KI-Betrugsanrufen", "url": "https://ostdeutscheallgemeine.com/article/betrugsanrufe-mit-ki-polizei-warnt-vor-falschen-stimmen-10573314"},
+    {"titel": "lexika.de: Neuerungen Dezember 2026", "url": "https://www.lexika.de/?p=238966"},
+    {"titel": "ORF: Strengere KI-Regeln sollen später kommen", "url": "https://orf.at/stories/3423764/"},
+    {"titel": "Tagesspiegel: KI-Einkaufsagenten starten im Handel", "url": "https://www.tagesspiegel.de/wirtschaft/die-agentische-ki-kommt-urlaubsbuchung-per-ki-einkaufsagenten-starten-im-handel-15081966.html"},
+    {"titel": "Ericsson: 6G-Zeitplan", "url": "https://www.ericsson.com/en/blog/2026/6/6g-standardization-key-milestones-and-ran-decisions"},
+    {"titel": "Datenschutzkonferenz: Positionspapier ISAC", "url": "https://www.datenschutzkonferenz-online.de/media/dskb/20260617_Beschluss_DSK_Positionspapier-ISAC-Standardisierung-in-WiFi-und-6G.pdf"},
+    {"titel": "PC-Welt: Router werden per Update zum Bewegungsmelder", "url": "https://www.pcwelt.de/?p=3215540"}
+  ],
+  "sprechtext": "Hallo, hier ist Jordea mit dem Funkwache-Wochenbericht für unsere Familie. Diese Woche gibt es ein wichtiges Thema: falsche Stimmen am Telefon. Eine künstliche Intelligenz kann heute aus kurzen Sprachaufnahmen eine Stimme nachmachen. Betrüger rufen dann an und klingen zum Beispiel wie euer Kind oder Enkel in Not. Deshalb mein Tipp: Vereinbart ein Familien-Codewort. Wer am Telefon Geld will, muss dieses Wort kennen. Und wenn ihr unsicher seid: auflegen und die Person unter ihrer bekannten Nummer zurückrufen. Die Polizei ruft übrigens nie an, um Geld zu verlangen. Zweites Thema: In Europa müssen KI-gemachte Bilder, Videos und Stimmen gekennzeichnet werden. Das hilft, aber Betrüger halten sich nicht daran. Und zum Schluss 6G, der nächste Mobilfunk. Die Regeln dafür werden bis Ende 2028 geschrieben, die ersten Netze kommen wohl ab 2030. 6G soll die Umgebung ähnlich wie ein Radar erkennen können. Heute müssen wir nichts tun, und Funkwache passt zu Hause schon auf. Die Ampel steht diese Woche auf Gelb: aufpassen, aber keine Angst. Bis nächsten Sonntag!",
+  "audio": "audio/2026-W50.mp3"
+}

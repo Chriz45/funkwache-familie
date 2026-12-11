@@ -1,0 +1,54 @@
+name: Vertonen und veröffentlichen
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "audio/**"
+      - "latest.json"
+      - "archiv.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Inhalte bauen und mit Jordeas Stimme vertonen
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 scripts/bauen.py
+
+      - name: Audio und Übersichten speichern
+        run: |
+          git config user.name "Funkwache Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add audio latest.json archiv.json
+          git diff --cached --quiet || git commit -m "Vertonung und Übersicht aktualisiert"
+          git push
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

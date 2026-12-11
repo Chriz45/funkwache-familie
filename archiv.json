@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "ausgaben": [
+    {
+      "ausgabe": "2026-W50",
+      "datum": "2026-12-13",
+      "titel": "KI-Stimmen am Telefon und der Weg zu 6G",
+      "ampel": "gelb",
+      "datei": "ausgaben/2026-W50.json"
+    }
+  ]
+}
